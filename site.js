@@ -51,7 +51,7 @@ export const site = {
   // Photos are names from scripts/optimize-images.py, e.g. "exec-2" -> /images/exec-2-*.webp
   heroImg: "exec-2",
   introImg: "detail-mirror",
-  // Gallery: cat = filter tab (Hotel / Rooms / Bathrooms), span = tile size (big, wide, tall or empty)
+  // Gallery: cat = filter tab (Hotel / Rooms / Bathrooms / Decor), span = tile size (big, wide, tall or empty)
   gallery: [
     { src: "hotel-day", alt: "Hotel MKR Regency, front view", cat: "Hotel", span: "big" },
     { src: "hotel-night", alt: "Hotel MKR Regency entrance at night", cat: "Hotel", span: "tall" },
@@ -66,6 +66,18 @@ export const site = {
     { src: "twin-3", alt: "Desk and wardrobe", cat: "Rooms", span: "" },
     { src: "bath-1", alt: "Marble-look bathroom", cat: "Bathrooms", span: "" },
     { src: "bath-2", alt: "Guest bathroom", cat: "Bathrooms", span: "tall" },
+    { src: "decor-1", alt: "Towel swan with rose petals, seen from above", cat: "Decor", span: "" },
+    { src: "decor-2", alt: "Suite with towel-art swans and rose petals on the bed and table", cat: "Decor", span: "" },
+    { src: "decor-3", alt: "Towel swan on the coffee table by the sofa", cat: "Decor", span: "wide" },
+    { src: "decor-4", alt: "Bed dressed with towel swans and a rose-petal heart", cat: "Decor", span: "tall" },
+    { src: "decor-5", alt: "Pair of towel swans and a rose-petal heart on the bed", cat: "Decor", span: "big" },
+    { src: "decor-6", alt: "Rose-petal table decor with the bed beyond", cat: "Decor", span: "" },
+    { src: "decor-7", alt: "Towel swan on a rose-petal table", cat: "Decor", span: "" },
+    { src: "decor-8", alt: "Welcome decor on the table, bed behind", cat: "Decor", span: "" },
+    { src: "decor-9", alt: "Hand-folded towel swan", cat: "Decor", span: "tall" },
+    { src: "decor-10", alt: "Bed with towel swans, rose petals and a heart", cat: "Decor", span: "wide" },
+    { src: "decor-11", alt: "Romantic room decor, bed and table", cat: "Decor", span: "" },
+    { src: "decor-12", alt: "Bed runner with towel swans and a rose-petal heart", cat: "Decor", span: "" },
   ],
 
   // Around the hotel: [place, distance]
